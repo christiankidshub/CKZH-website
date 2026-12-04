@@ -1,0 +1,5 @@
+/* Tailwind entry. Build with: npm run build:css  (outputs css/tailwind.css)
+   Only scans the files below, so unused utilities are not shipped. */
+@import "tailwindcss" source(none);
+@source "../index.html";
+@source "../js";
