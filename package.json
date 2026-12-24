@@ -6,7 +6,8 @@
     "vendor": "node scripts/copy-vendor.mjs",
     "build:css": "tailwindcss -i ./src/tailwind.css -o ./css/tailwind.css --minify",
     "watch:css": "tailwindcss -i ./src/tailwind.css -o ./css/tailwind.css --watch",
-    "build": "npm run vendor && npm run build:css"
+    "build": "npm run vendor && npm run pages && npm run build:css",
+    "pages": "node scripts/build-pages.mjs"
   },
   "keywords": [],
   "author": "",

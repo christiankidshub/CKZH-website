@@ -13,33 +13,58 @@
 <link rel="stylesheet" href="css/styles.css">
 
 </head>
-<body>
+<body data-page="home">
+<!-- include:header -->
 <header class="nav" id="top">
-  <div class="wrap">
-    <a class="brand" href="#home" aria-label="Christian Kids Hub home">
+  <div class="wrap nav-top">
+    <a class="brand" href="index.html" aria-label="Christian Kids Hub home">
       <img class="mark" src="images/logo2.png" alt="">
       <span><b>Christian Kids Hub</b><small>Proverbs 22:6</small></span>
     </a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navList"><i class="fa-solid fa-bars" aria-hidden="true"></i> Menu</button>
-    <ul id="navList">
-      <li><a href="#about">About</a></li>
-      <li><a href="#values">Values</a></li>
-      <li><a href="#activities">Activities</a></li>
-      <li><a href="#onsite">On-site</a></li>
-      <li><a href="#programs">Programs</a></li>
-      <li><a href="#packages">Packages</a></li>
-      <li><a class="cta" href="#contact">Contact us</a></li>
-    </ul>
+    <div class="tb">
+      <a href="tel:+256774528517" aria-label="Call +256 774 528 517"><i class="fa-solid fa-phone" aria-hidden="true"></i><span class="tb-txt"> +256 774 528 517</span></a>
+      <a href="https://wa.me/256774528517" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span class="tb-txt"> WhatsApp</span></a>
+      <a class="tb-wide" href="mailto:christiankzhub@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> christiankzhub@gmail.com</a>
+      <span class="tb-social tb-wide">
+        <a href="https://www.instagram.com/christian_kidshub?cnvx=bGhrOWdhem45MHQ4&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://www.facebook.com/share/192dBV9pv9/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="https://x.com/hub_kidz?s=11&amp;t=ysMUZfSWG7PS-PDl4KgsYw" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+      </span>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navList"><i class="fa-solid fa-bars" aria-hidden="true"></i> Menu</button>
   </div>
+  <nav class="nav-main" aria-label="Main">
+    <div class="wrap">
+      <ul id="navList">
+        <li><a href="index.html" data-nav="home">Home</a></li>
+        <li class="has-sub">
+          <a href="index.html#about" data-nav="about">About Us</a><button class="sub-btn" type="button" aria-expanded="false" aria-controls="subAbout" aria-label="More About Us pages"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <ul class="sub-menu" id="subAbout">
+            <li><a href="index.html#about">About Christian Kids Hub</a></li>
+            <li><a href="founder.html" data-nav="founder">Meet Our Founder</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html#pillars" data-nav="pillars">Our Four Pillars</a></li>
+        <li><a href="index.html#activities" data-nav="programmes">Our Programmes</a></li>
+        <li><a href="quisat.html" data-nav="quisat">Quisat</a></li>
+        <li><a href="partnerships.html" data-nav="partnerships">Partnerships</a></li>
+        <li><a href="careers.html" data-nav="careers">Careers &amp; Opportunities</a></li>
+        <li><a href="support.html" data-nav="support">Support Our Mission</a></li>
+        <li><a class="cta" href="index.html#contact" data-nav="contact">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
 </header>
+<!-- /include:header -->
 
 <section class="hero" id="home" aria-label="Welcome">
   <div class="hero-inner">
-    <h1>Raising a <em>God-fearing</em> generation, one child at a time.</h1>
-    <p class="sub">Christian Kids Hub supports the holistic development of children and teens through online and on-site programmes: Bible stories, talent mentorship, character, leadership and even cooking.</p>
+    <p class="eyebrow"><i class="fa-solid fa-book-bible" aria-hidden="true"></i> Proverbs 22:6</p>
+    <h1><span>Training a Child.</span> <span>Equipping a <em>Generation.</em></span> <span>Transforming the Future.</span></h1>
+    <p class="sub">Connecting parents, professionals, institutions and technology to raise a God-fearing, skilled and empowered generation.</p>
     <div class="btns">
-      <a class="btn lime" href="#packages">See packages</a>
-      <a class="btn ghost" href="#activities">Explore activities</a>
+      <a class="btn lime" href="#pillars">Explore Our Pillars</a>
+      <a class="btn ghost" href="quisat.html">Discover Quisat <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
   </div>
 </section>
@@ -64,18 +89,42 @@
     <div>
       <p class="eyebrow">About us</p>
       <h2 style="margin-top:10px">A hub for the whole child</h2>
-      <p class="lede" style="margin-top:16px">Christian Kidz Hub is a platform dedicated to facilitating the holistic development of children and teens below 16 years of age. We run both online and on-site programmes and services.</p>
+      <p class="lede" style="margin-top:16px">Christian Kids Hub Limited is a Christian child development organisation dedicated to the holistic development of children and teens below 16 years of age. We run online and on-site programmes and services, and we bring parents, professionals, institutions and technology together around every child.</p>
+      <p class="about-faith">Our work is built on God’s Word and guided by Proverbs 22:6. Our values are summed up in <a href="#values">PG CHILD</a>.</p>
+      <a class="org-link" href="quisat.html">
+        <img src="images/quisat-logo.png" alt="Quisat" width="692" height="361">
+        <span><b>Parent organisation of Quisat</b>Our digital innovation, connecting families with schools, churches, healthcare providers and other child-focused organisations.</span>
+        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+      </a>
       <div class="vm">
         <article>
-          <h3>Our vision</h3>
-          <p>To raise a disciplined, God-fearing generation, equipped with sound Biblical doctrine, who will glorify God with their natural and learned talents and skills.</p>
+          <h3><i class="fa-solid fa-eye" aria-hidden="true"></i> Our vision</h3>
+          <p>To see every child holistically trained, equipped and empowered to fulfil their God-given potential.</p>
         </article>
         <article>
-          <h3>Our mission</h3>
-          <p>To partner with parents, guardians and the community at large to train up children in the way they should go such that when they are old, they will not depart from it.</p>
-          <small>Proverbs 22:6</small>
+          <h3><i class="fa-solid fa-compass" aria-hidden="true"></i> Our mission</h3>
+          <p>To create a collaborative ecosystem that brings together parents, professionals, institutions and innovative technology to support the holistic development of children.</p>
+        </article>
+        <article class="wide">
+          <h3><i class="fa-solid fa-people-roof" aria-hidden="true"></i> Our philosophy</h3>
+          <p>Raising a child is a shared responsibility. Every environment a child interacts with should intentionally contribute to their spiritual, intellectual, emotional, social and physical development.</p>
         </article>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="founder-intro" id="founder-intro" aria-labelledby="founderIntroH">
+  <div class="wrap fi-grid">
+    <figure class="fi-photo">
+      <img src="images/founder/ronald-jeero-mukisa-480.jpg" srcset="images/founder/ronald-jeero-mukisa-480.jpg 480w, images/founder/ronald-jeero-mukisa.jpg 900w" sizes="(max-width:700px) 70vw, 320px" width="480" height="640" alt="Portrait of Ronald Jeero Mukisa, founder of Christian Kids Hub and Quisat" loading="lazy">
+    </figure>
+    <div class="fi-text">
+      <p class="kicker">Meet our founder</p>
+      <h2 id="founderIntroH">Ronald Jeero Mukisa</h2>
+      <p class="fi-role">Founder – Christian Kids Hub &amp; Quisat</p>
+      <p>Meet Ronald Jeero Mukisa, founder of Christian Kids Hub and Quisat, a child development specialist and advocate whose experience in ministry, child development and leadership inspires a connected ecosystem for children, parents and institutions.</p>
+      <a class="btn pink" href="founder.html">Meet Our Founder <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
   </div>
 </section>
@@ -94,6 +143,115 @@
       <div><b>I</b><span>Integrity</span></div>
       <div><b>L</b><span>Love</span></div>
       <div><b>D</b><span>Development</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="pillars-sec" id="pillars">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Our four pillars</p>
+      <h2>Every child at the centre</h2>
+      <p class="lede">Four pillars working together around every child, connected by Quisat, our digital innovation.</p>
+    </div>
+
+    <div class="eco-grid">
+      <figure class="eco" aria-labelledby="ecoCap">
+        <div class="eco-box">
+          <svg class="eco-lines" viewBox="0 0 100 100" aria-hidden="true">
+            <circle class="eco-ring" cx="50" cy="50" r="35"/>
+            <line x1="50" y1="50" x2="50" y2="15"/><line x1="50" y1="50" x2="85" y2="50"/>
+            <line x1="50" y1="50" x2="50" y2="85"/><line x1="50" y1="50" x2="15" y2="50"/>
+          </svg>
+          <div class="eco-child"><img src="ckh-website-images/03-girl-flower-crown.jpg" alt=""><span>The Child</span></div>
+          <a class="eco-node n1" href="#pillar-child"><i class="fa-solid fa-child-reaching" aria-hidden="true"></i><span>Child development programmes</span></a>
+          <a class="eco-node n2" href="#pillar-parents"><i class="fa-solid fa-hands-holding-child" aria-hidden="true"></i><span>Parent empowerment</span></a>
+          <a class="eco-node n3" href="#pillar-employment"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>Employment</span></a>
+          <a class="eco-node n4" href="#pillar-partners"><i class="fa-solid fa-handshake" aria-hidden="true"></i><span>Partnerships</span></a>
+          <a class="eco-quisat" href="quisat.html"><img src="images/quisat-logo.png" alt="Quisat"><span>Digital bridge</span></a>
+        </div>
+        <figcaption id="ecoCap" class="sr-only">Diagram: the child at the centre, surrounded by Christian Kids Hub Limited’s four pillars (child development programmes, parent empowerment, employment and partnerships), with Quisat as the digital ring connecting all four.</figcaption>
+      </figure>
+      <div class="eco-text">
+        <p class="eco-org"><span>Christian Kids Hub Limited</span></p>
+        <h3>One ecosystem around every child</h3>
+        <p>Christian Kids Hub Limited works through four pillars: child development programmes, parent empowerment, employment and strategic partnerships.</p>
+        <p><b>Quisat</b>, our digital innovation, is the bridge that connects them, linking parents with schools, churches, healthcare providers and other child-focused organisations.</p>
+        <a class="btn pink" href="quisat.html">Discover Quisat <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+
+    <div class="pillars">
+      <article class="pillar" id="pillar-child">
+        <div class="pillar-img"><img src="ckh-website-images/03-girl-flower-crown.jpg" alt="Smiling girl wearing a flower crown" loading="lazy"><span class="pillar-no" aria-hidden="true">1</span></div>
+        <div class="pillar-body">
+          <span class="kicker"><i class="fa-solid fa-child-reaching" aria-hidden="true"></i> Train and Equip 360°</span>
+          <h3>The Child</h3>
+          <p>Holistically develop children spiritually, academically, socially, emotionally, physically and creatively. Nurture character, leadership, talents, practical life skills and Christian values.</p>
+          <a class="text-link" href="#activities">Our programmes <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+      <article class="pillar" id="pillar-parents">
+        <div class="pillar-img"><img src="ckh-website-images/page-01-6.jpg" alt="A parent and her daughter cooking together" loading="lazy"><span class="pillar-no" aria-hidden="true">2</span></div>
+        <div class="pillar-body">
+          <span class="kicker"><i class="fa-solid fa-hands-holding-child" aria-hidden="true"></i> Co-existing and Empowering</span>
+          <h3>Parents</h3>
+          <p>Walk alongside parents and guardians, equipping them with knowledge, resources, programmes and technology to intentionally raise, train and equip their children.</p>
+          <a class="text-link" href="quisat.html">Quisat for parents <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+      <article class="pillar" id="pillar-employment">
+        <div class="pillar-img"><img src="ckh-website-images/12-facilitator-smiling.jpg" alt="Smiling Christian Kids Hub facilitator" loading="lazy"><span class="pillar-no" aria-hidden="true">3</span></div>
+        <div class="pillar-body">
+          <span class="kicker"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Opportunity</span>
+          <h3>Employment and Empowerment</h3>
+          <p>Create employment, entrepreneurship and professional development opportunities for young people and individuals whose skills, talents and expertise can add meaningful value to a child’s life.</p>
+          <a class="text-link" href="careers.html">Careers &amp; opportunities <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+      <article class="pillar" id="pillar-partners">
+        <div class="pillar-img"><img src="ckh-website-images/01-children-cooking.jpg" alt="Children preparing food together with an adult" loading="lazy"><span class="pillar-no" aria-hidden="true">4</span></div>
+        <div class="pillar-body">
+          <span class="kicker"><i class="fa-solid fa-handshake" aria-hidden="true"></i> Working together</span>
+          <h3>Strategic Partnerships</h3>
+          <p>Partner with every environment that influences a child: schools, families, churches, NGOs, healthcare providers, businesses and community organisations, to collectively train and equip children.</p>
+          <a class="text-link" href="partnerships.html">Become a partner <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="quisat-sec" id="quisat">
+  <div class="wrap qs-grid">
+    <div class="qs-intro">
+      <div class="qs-logo"><img src="images/quisat-logo.png" alt="Quisat" width="692" height="361"></div>
+      <p class="qs-powered">Quisat – Powered by Christian Kids Hub Limited</p>
+      <h2>One child. One connected world.</h2>
+      <p>Quisat is an innovative digital platform developed under Christian Kids Hub Limited to connect parents with essential child-focused services, institutions and opportunities. Through Quisat, parents, schools, churches, healthcare providers and other child-focused organisations can communicate and collaborate to support holistic child development.</p>
+      <div class="btns">
+        <a class="btn lime" href="https://www.quisat.com" target="_blank" rel="noopener">Explore Quisat <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        <a class="btn outline" href="https://app.quisat.com/business/register" target="_blank" rel="noopener">Register your organisation</a>
+      </div>
+      <div class="stores">
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.katende.quisat" target="_blank" rel="noopener"><i class="fa-brands fa-google-play" aria-hidden="true"></i><span><small>Get it on</small>Google Play</span></a>
+        <a class="store" href="https://apps.apple.com/us/app/quisat/id6777901841" target="_blank" rel="noopener"><i class="fa-brands fa-apple" aria-hidden="true"></i><span><small>Download on the</small>App Store</span></a>
+      </div>
+      <p class="qs-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> The Quisat app is free to download. Christian Kids Hub programmes have their own fees, and services offered by schools, clinics, shops and other organisations through Quisat are priced by those providers.</p>
+    </div>
+    <div class="qs-services">
+      <h3 class="sr-only">What you can do on Quisat</h3>
+      <ul>
+        <li><i class="fa-solid fa-school" aria-hidden="true"></i><div><b>School Digital Communication Media</b><span>Academic updates, assignments, reports, announcements, attendance, events and school-parent communication.</span></div></li>
+        <li><i class="fa-solid fa-church" aria-hidden="true"></i><div><b>Children’s Ministry</b><span>Sunday lessons, check-in, discipleship, events and communication.</span></div></li>
+        <li><i class="fa-solid fa-stethoscope" aria-hidden="true"></i><div><b>Children’s Healthcare</b><span>Clinics, appointments, healthcare services and medical updates.</span></div></li>
+        <li><i class="fa-solid fa-seedling" aria-hidden="true"></i><div><b>Mentorship &amp; Development</b><span>Christian programmes, leadership, talents and life skills.</span></div></li>
+        <li><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i><div><b>Kids’ Mart &amp; Stationery</b><span>Children’s products and school supplies.</span></div></li>
+        <li><i class="fa-solid fa-ticket" aria-hidden="true"></i><div><b>Children’s Events &amp; Fun Places</b><span>Discover, book and participate in child-friendly activities.</span></div></li>
+        <li><i class="fa-solid fa-people-roof" aria-hidden="true"></i><div><b>Parents’ Corner</b><span>Parenting resources, workshops and family development.</span></div></li>
+        <li><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i><div><b>NGOs &amp; Child Sponsorship</b><span>Connect organisations and individuals to opportunities to support children.</span></div></li>
+      </ul>
+      <a class="qs-more" href="quisat.html">Learn more about Quisat <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
   </div>
 </section>
@@ -134,8 +292,8 @@
       </article>
       <article class="card">
         <div class="img"><img src="ckh-website-images/09-kitchen-vegetables.jpg" alt="Fresh vegetables and eggs on a chopping board" loading="lazy"></div>
-        <div class="body"><span class="kicker">Saturday cooking</span><h3>Kitchen Buddies</h3>
-          <p>Mr Peter, a professional chef, teaches the children a simple recipe every week. He sends the ingredients list every Tuesday, and every Saturday morning we log in to cook vegetable rice with carrot soup, bake a banana cake or fill a jug with fresh juice.</p></div>
+        <div class="body"><span class="kicker">Life skills in the kitchen</span><h3>Kitchen Buddies</h3>
+          <p>Kitchen Buddies equips children with practical cooking skills, creativity, teamwork, responsibility, nutrition awareness and essential life skills. Guided by a professional chef, children learn simple recipes such as vegetable rice with carrot soup, banana cake and fresh juice.</p></div>
       </article>
     </div>
   </div>
@@ -180,12 +338,11 @@
     <div class="progs">
       <article class="prog buzz">
         <div class="prog-photo"><img src="ckh-website-images/page-04-1.jpg" alt="Smiling girl in a striped top"></div>
-        <span class="price">30,000/=</span>
         <div class="prog-body">
           <h3>Sato Buzz</h3>
           <p class="sm">Our Saturday programme.</p>
           <ul class="two"><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-scissors"></i></span>Crafts</li><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-book-open"></i></span>Story Telling</li><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-laptop-code"></i></span>Coding</li><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-book-open-reader"></i></span>Readers Digest</li><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-user-graduate"></i></span>Mentorship</li><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-kitchen-set"></i></span>Kitchen Buddies</li></ul>
-          <span class="prog-cta soon">Schedule and venue: to be added</span>
+          <a class="prog-cta" href="https://wa.me/256774528517?text=Hello%20Christian%20Kids%20Hub%2C%20I%27d%20like%20to%20enquire%20about%20Sato%20Buzz." target="_blank" rel="noopener">Enquire now <i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
         </div>
       </article>
       <article class="prog combo">
@@ -194,7 +351,7 @@
           <h3>Weekend Combo</h3>
           <p class="sm">Four favourites in one weekend bundle.</p>
           <ul><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-star"></i></span>Character Boost</li><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-stairs"></i></span>Behaviour Ladder</li><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-book-bible"></i></span>Bible Adventure</li><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-kitchen-set"></i></span>Kitchen Buddies</li></ul>
-          <a class="prog-cta" href="http://forms.gle/XFW8TLxXSqQsA2jdA" target="_blank" rel="noopener">Register now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="prog-cta" href="https://forms.gle/XFW8TLxXSqQsA2jdA" target="_blank" rel="noopener">Register now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
         </div>
       </article>
       <article class="prog music">
@@ -204,7 +361,7 @@
           <h3>Sound of Music</h3>
           <p class="sm">For young musicians and singers.</p>
           <ul><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-pen-nib"></i></span>Song Writing</li><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-microphone"></i></span>Voice Training</li><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-music"></i></span>Reading Music</li><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-record-vinyl"></i></span>Classical Music</li><li><span class="ico" aria-hidden="true"><i class="fa-solid fa-guitar"></i></span>Music Instruments</li></ul>
-          <a class="prog-cta" href="http://forms.gle/XFW8TLxXSqQsA2jdA" target="_blank" rel="noopener">Register now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="prog-cta" href="https://forms.gle/XFW8TLxXSqQsA2jdA" target="_blank" rel="noopener">Register now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
         </div>
       </article>
     </div>
@@ -245,7 +402,66 @@
         <i class="fa-solid fa-download" aria-hidden="true"></i>Download packages <span class="text-xs font-bold opacity-80">PDF</span>
       </a>
     </div>
-    <p class="fine">Amounts as listed in the brochure. Currency: <span class="ph">confirm, e.g. UGX</span></p>
+    <p class="fine">All amounts are in Ugandan Shillings (UGX).</p>
+  </div>
+</section>
+
+<section class="partners-sec" id="partnerships">
+  <div class="wrap">
+    <div class="ps-head">
+      <p class="kicker">Partnerships &amp; opportunities</p>
+      <h2>It takes an ecosystem to raise a child</h2>
+      <p class="lede">We invite organisations and individuals who share the passion for training and equipping children.</p>
+    </div>
+    <ul class="ps-types">
+      <li><i class="fa-solid fa-school" aria-hidden="true"></i><b>Schools</b><span>Education and digital transformation</span></li>
+      <li><i class="fa-solid fa-church" aria-hidden="true"></i><b>Churches</b><span>Spiritual development and discipleship</span></li>
+      <li><i class="fa-solid fa-people-roof" aria-hidden="true"></i><b>Families</b><span>Parenting and holistic development</span></li>
+      <li><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i><b>NGOs</b><span>Child welfare, sponsorship and empowerment</span></li>
+      <li><i class="fa-solid fa-stethoscope" aria-hidden="true"></i><b>Healthcare institutions</b><span>Health and wellbeing</span></li>
+      <li><i class="fa-solid fa-building" aria-hidden="true"></i><b>Corporate companies</b><span>Sponsorship, employment and social responsibility</span></li>
+      <li><i class="fa-solid fa-user-tie" aria-hidden="true"></i><b>Professionals</b><span>Mentorship, training and talent development</span></li>
+      <li><i class="fa-solid fa-landmark" aria-hidden="true"></i><b>Government &amp; international organisations</b><span>Child development, funding, innovation and programme expansion</span></li>
+    </ul>
+    <div class="ps-ctas">
+      <a class="ps-cta" href="partnerships.html">
+        <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+        <span><b>Become a Partner</b><small>Work with us to train and equip children.</small></span>
+        <i class="fa-solid fa-arrow-right go" aria-hidden="true"></i>
+      </a>
+      <a class="ps-cta" href="support.html">
+        <i class="fa-solid fa-heart" aria-hidden="true"></i>
+        <span><b>Support Our Mission</b><small>Sponsorship and donation enquiries.</small></span>
+        <i class="fa-solid fa-arrow-right go" aria-hidden="true"></i>
+      </a>
+      <a class="ps-cta" href="careers.html">
+        <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+        <span><b>Work With Us</b><small>Use your talent to transform a child’s life.</small></span>
+        <i class="fa-solid fa-arrow-right go" aria-hidden="true"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!--
+  IMPACT AND TESTIMONIALS. This section stays hidden until it has approved content (brief: verified
+  statistics and consented testimonials only). js/main.js shows it only when at least one item below
+  carries the right mark, and removes any item without it:
+    - statistic:   <li class="stat" data-verified="yes"><b>NUMBER</b><span>WHAT IT COUNTS</span></li>
+    - testimonial: <figure class="quote-card" data-consent="yes"><blockquote>QUOTE</blockquote>
+                     <figcaption><b>NAME</b><span>ROLE, e.g. Parent</span></figcaption></figure>
+  Only add data-verified / data-consent once the owner has confirmed the figure or holds written consent.
+-->
+<section class="impact-sec" id="impact" hidden>
+  <div class="wrap">
+    <div class="ps-head">
+      <p class="kicker">Our impact</p>
+      <h2>Lives being trained and equipped</h2>
+    </div>
+    <ul class="impact-stats">
+    </ul>
+    <div class="quote-cards">
+    </div>
   </div>
 </section>
 
@@ -254,34 +470,100 @@
     <div>
       <p class="eyebrow">Contact us</p>
       <h2 style="margin-top:10px">Let’s talk about your child</h2>
-      <p class="lede" style="margin-top:14px;margin-bottom:24px">Call or WhatsApp any of our numbers, or send us an email.</p>
+      <p class="lede" style="margin-top:14px;margin-bottom:24px">Call or WhatsApp us, or send us an email.</p>
       <div class="clist">
-        <div class="crow"><div><div class="lbl"><i class="fa-solid fa-phone" aria-hidden="true"></i> Phone</div><div class="val">+254 701 018 664</div></div><button class="copy" data-copy="+254701018664"><i class="fa-regular fa-copy" aria-hidden="true"></i> Copy</button></div>
-        <div class="crow"><div><div class="lbl"><i class="fa-solid fa-phone" aria-hidden="true"></i> Phone</div><div class="val">+256 704 308 983</div></div><button class="copy" data-copy="+256704308983"><i class="fa-regular fa-copy" aria-hidden="true"></i> Copy</button></div>
-        <div class="crow"><div><div class="lbl"><i class="fa-solid fa-phone" aria-hidden="true"></i> Phone</div><div class="val">+256 774 528 517</div></div><button class="copy" data-copy="+256774528517"><i class="fa-regular fa-copy" aria-hidden="true"></i> Copy</button></div>
-        <div class="crow"><div><div class="lbl"><i class="fa-solid fa-phone" aria-hidden="true"></i> Phone</div><div class="val">+256 704 122 938</div></div><button class="copy" data-copy="+256704122938"><i class="fa-regular fa-copy" aria-hidden="true"></i> Copy</button></div>
-        <div class="crow"><div><div class="lbl"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</div><div class="val">christiankzhub@gmail.com</div></div><button class="copy" data-copy="christiankzhub@gmail.com"><i class="fa-regular fa-copy" aria-hidden="true"></i> Copy</button></div>
+        <div class="crow"><div><div class="lbl"><i class="fa-solid fa-phone" aria-hidden="true"></i> Phone &amp; WhatsApp</div><a class="val" href="tel:+256774528517">+256 774 528 517</a></div>
+          <div class="acts">
+            <a class="copy" href="tel:+256774528517"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call</a>
+            <a class="copy" href="https://wa.me/256774528517" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+            <button class="copy" data-copy="+256774528517"><i class="fa-regular fa-copy" aria-hidden="true"></i> Copy</button>
+          </div></div>
+        <div class="crow"><div><div class="lbl"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</div><a class="val" href="mailto:christiankzhub@gmail.com">christiankzhub@gmail.com</a></div>
+          <div class="acts">
+            <a class="copy" href="mailto:christiankzhub@gmail.com"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Email</a>
+            <button class="copy" data-copy="christiankzhub@gmail.com"><i class="fa-regular fa-copy" aria-hidden="true"></i> Copy</button>
+          </div></div>
       </div>
     </div>
     <div class="contact-card">
       <h3>Visit &amp; follow</h3>
       <div><div class="lbl" style="opacity:.8;font-weight:800;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase">Website</div><div style="font-weight:800;font-size:1.1rem">www.christiankidzhub.com</div></div>
-      <div><div class="lbl" style="opacity:.8;font-weight:800;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase">Address</div><span class="ph">Physical location to be added</span></div>
-      <div style="position:relative;z-index:1"><div style="opacity:.8;font-weight:800;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px">Follow us: Christian Kids Hub</div>
-        <div class="social"><span><i class="fa-brands fa-facebook-f" aria-hidden="true"></i> Facebook</span><span><i class="fa-brands fa-x-twitter" aria-hidden="true"></i> Twitter / X</span><span><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram</span></div>
-        <p style="margin-top:10px;font-size:.9rem;opacity:.85">Profile links: <span class="ph">to be added</span></p>
+      <div><div class="lbl" style="opacity:.8;font-weight:800;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase">Our locations</div>
+        <ul class="addr">
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Makerere Kavule, Uganda</li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Gayaza Kayebe, Uganda</li>
+        </ul>
       </div>
-      <a class="btn lime" style="justify-self:start;position:relative;z-index:1" href="http://forms.gle/XFW8TLxXSqQsA2jdA" target="_blank" rel="noopener">Register online <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <div style="position:relative;z-index:1"><div style="opacity:.8;font-weight:800;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px">Follow us: Christian Kids Hub</div>
+        <div class="social">
+          <a href="https://www.instagram.com/christian_kidshub?cnvx=bGhrOWdhem45MHQ4&amp;utm_source=qr" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram</a>
+          <a href="https://www.facebook.com/share/192dBV9pv9/?mibextid=wwXIfr" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i> Facebook</a>
+          <a href="https://x.com/hub_kidz?s=11&amp;t=ysMUZfSWG7PS-PDl4KgsYw" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i> X</a>
+          <a href="https://wa.me/256774528517" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+        </div>
+      </div>
+      <a class="btn lime" style="justify-self:start;position:relative;z-index:1" href="https://forms.gle/XFW8TLxXSqQsA2jdA" target="_blank" rel="noopener">Register online <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
   </div>
 </section>
 
-<footer>
-  <div class="wrap">
-    <div><b style="font-family:var(--display);font-weight:400;font-size:1.1rem">Christian Kids Hub</b> <span class="muted">· Proverbs 22:6</span></div>
-    <div class="muted">© <span id="yr"></span> Christian Kids Hub</div>
+<!-- include:footer -->
+<footer class="site-footer">
+  <div class="wrap ft-grid">
+    <div class="ft-brand">
+      <a href="index.html" class="ft-logo" aria-label="Christian Kids Hub home"><img src="images/logo.PNG" alt="Christian Kids Hub, Proverbs 22:6" width="365" height="264" loading="lazy"></a>
+      <p class="ft-tag"><b>Christian Kids Hub</b> Training a Child. Equipping a Generation. Connecting an Ecosystem.</p>
+      <div class="ft-social">
+        <a href="https://www.instagram.com/christian_kidshub?cnvx=bGhrOWdhem45MHQ4&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://www.facebook.com/share/192dBV9pv9/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="https://x.com/hub_kidz?s=11&amp;t=ysMUZfSWG7PS-PDl4KgsYw" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+        <a href="https://wa.me/256774528517" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+      </div>
+    </div>
+
+    <nav class="ft-col" aria-label="Quick links">
+      <h2>Quick links</h2>
+      <ul>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#pillars">Four Pillars</a></li>
+        <li><a href="index.html#activities">Programmes</a></li>
+        <li><a href="quisat.html">Quisat</a></li>
+        <li><a href="partnerships.html">Partnerships</a></li>
+        <li><a href="careers.html">Careers</a></li>
+      </ul>
+    </nav>
+
+    <div class="ft-col">
+      <h2>Contact</h2>
+      <ul class="ft-contact">
+        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+256774528517">+256 774 528 517</a></li>
+        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:christiankzhub@gmail.com">christiankzhub@gmail.com</a></li>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Makerere Kavule<br>Gayaza Kayebe, Uganda</span></li>
+      </ul>
+    </div>
+
+    <div class="ft-col ft-quisat">
+      <h2>Our Digital Innovation</h2>
+      <a class="ft-qs" href="https://www.quisat.com" target="_blank" rel="noopener">
+        <img src="images/quisat-logo.png" alt="" width="692" height="361" loading="lazy">
+        <span><b>Quisat</b>www.quisat.com</span>
+      </a>
+      <a class="ft-more" href="quisat.html">About Quisat <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+  </div>
+
+  <div class="ft-bottom">
+    <div class="wrap">
+      <p>© <span id="yr">2026</span> Christian Kids Hub Limited. All rights reserved.</p>
+      <ul class="ft-legal">
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="child-safeguarding-policy.html">Child Safeguarding Policy</a></li>
+        <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
   </div>
 </footer>
+<!-- /include:footer -->
 
 <script src="js/main.js"></script>
 </body>
