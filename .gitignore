@@ -3,3 +3,6 @@
 *.log
 Thumbs.db
 desktop.ini
+
+# Internal owner review notes (kept local only)
+OWNER-REVIEW.md
