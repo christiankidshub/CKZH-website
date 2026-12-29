@@ -728,12 +728,8 @@ a.copy{text-decoration:none}
 @media (max-width:1000px){.fd-pillars{grid-template-columns:repeat(2,minmax(0,1fr))}.fd-quisat{grid-template-columns:1fr;justify-items:start}}
 @media (max-width:560px){.fd-pillars{grid-template-columns:1fr}}
 
-/* ---------- Policy pages (drafts) ---------- */
+/* ---------- Policy pages ---------- */
 .policy{padding-top:clamp(32px,5vw,56px)}
-.draft-banner{display:flex;gap:14px;align-items:flex-start;max-width:1000px;margin:0 auto clamp(28px,4vw,44px);padding:16px 20px;border-radius:18px;background:var(--surface-2);border:2px dashed var(--magenta)}
-.draft-banner > i{font-size:1.4rem;color:var(--magenta);margin-top:2px}
-.draft-banner b{font-family:var(--display);font-weight:400;font-size:1.2rem;color:var(--head)}
-.draft-banner p{margin:4px 0 0;font-size:.94rem}
 .pol-grid{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(28px,5vw,56px);max-width:1000px;margin:0 auto;align-items:start}
 .pol-toc{position:sticky;top:calc(var(--main-h) + 24px);font-size:.92rem}
 .pol-toc p{margin:0 0 10px;font-weight:800;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pink)}
@@ -752,7 +748,14 @@ a.copy{text-decoration:none}
 .pol-body a{color:var(--magenta);font-weight:700}
 .pol-contact{list-style:none;padding:14px 18px!important;border-radius:14px;background:var(--surface-2)}
 .pol-contact i{color:var(--magenta);width:18px;text-align:center;margin-right:6px}
-.owner-note{margin:14px 0 16px;padding:12px 16px;border-radius:12px;background:color-mix(in srgb,var(--lime) 16%,#fff);border-left:5px solid var(--lime)}
-.owner-note b{display:flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--lime-ink)}
-.owner-note p{margin:4px 0 0!important;font-size:.93rem}
 @media (max-width:820px){.pol-grid{grid-template-columns:1fr}.pol-toc{position:static;padding:16px 18px;border-radius:16px;background:var(--surface-2)}}
+
+/* ---------- On-site activities: photos ---------- */
+.onsite-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.onsite-body .svc{grid-template-columns:1fr}
+.onsite-photos{position:relative;display:flex;flex-direction:column}
+.onsite-photos figure{margin:0;border-radius:26px 8px 26px 8px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.3);border:5px solid #fff}
+.onsite-photos figure:first-child{width:70%;transform:rotate(-2deg)}
+.onsite-photos figure:last-child{position:relative;width:58%;margin:-34% 0 0 auto;transform:rotate(3deg)}
+.onsite-photos img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+@media (max-width:820px){.onsite-body{grid-template-columns:1fr}.onsite-photos{max-width:460px;width:100%;margin-inline:auto}}
